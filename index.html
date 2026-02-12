@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Profile Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Main content landmark -->
+  <main role="main">
+    <div class="card" tabindex="0" aria-label="User profile card" role="region" aria-live="polite">
+      <img src="https://img.freepik.com/premium-photo/cute-arab-woman-wearing-hijab-cartoon-character-isolated_1095494-571.jpg" 
+           alt="Cute Arab woman wearing hijab" 
+           aria-hidden="false">
+      <h2>Rukhya Shaik</h2>
+      <p>Frontend Developer | Accessibility Advocate</p>
+      <button id="speakBtn" aria-label="Speak profile info" title="Click or press Enter to hear profile info">Speak Info</button>
+    </div>
+  </main>
+
+  <!-- Live region for dynamic announcements -->
+  <div id="liveRegion" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
