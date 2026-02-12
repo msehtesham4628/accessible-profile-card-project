@@ -30,3 +30,4 @@ document.addEventListener('keydown', (e) => {
     liveRegion.textContent = "Keyboard shortcut used.";
   }
 });
+
